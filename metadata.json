@@ -1,0 +1,7 @@
+{
+  "name": "声影模仿 AI - 专业配音工具",
+  "description": "先进的语音克隆与配音工具，利用 Gemini 技术模仿参考片段的音色、风格和习惯。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
